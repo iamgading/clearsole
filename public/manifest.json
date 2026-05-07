@@ -1,0 +1,21 @@
+{
+  "name": "Clearsole — Jasa Cuci Sepatu Profesional",
+  "short_name": "Clearsole",
+  "description": "Layanan cuci & perawatan sepatu profesional di Palangka Raya. Tanpa detergent, antar-jemput praktis.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f0f2f5",
+  "theme_color": "#0f2f57",
+  "icons": [
+    {
+      "src": "/logo-clearsole.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo-clearsole.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
